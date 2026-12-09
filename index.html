@@ -1,16 +1,16 @@
 <!doctype html>
-<html lang="en" dir="ltr" data-theme="light" data-color="cyan" data-font="almarai">
+<html lang="ar" dir="rtl" data-theme="light" data-color="cyan" data-font="almarai">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>Abdalzyz Alemam — Front-End Developer</title>
+<title>عبدالعزيز الإمام — مطور واجهات أمامية</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Cairo:wght@400;600;700;800;900&family=Readex+Pro:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
 <script>
-(function(){try{var st=JSON.parse(localStorage.getItem('abdalzyzSettings')||'{}');var d=document.documentElement;d.setAttribute('data-theme',['light','dark'].indexOf(st.theme)>=0?st.theme:'light');d.setAttribute('data-color',['blue','cyan','gray','gold'].indexOf(st.color)>=0?st.color:'cyan');d.setAttribute('data-font',st.font||'almarai');}catch(e){}})();
+(function(){try{var st=JSON.parse(localStorage.getItem('abdalzyzSettings')||'{}');var d=document.documentElement;d.setAttribute('data-theme',['light','dark'].indexOf(st.theme)>=0?st.theme:'light');d.setAttribute('data-color',['blue','cyan','gray','gold'].indexOf(st.color)>=0?st.color:'cyan');d.setAttribute('data-font',st.font||'almarai');var lg=(st.lang==='en')?'en':'ar';d.setAttribute('lang',lg);d.setAttribute('dir',lg==='ar'?'rtl':'ltr');}catch(e){}})();
 </script>
 <style>
 :root{
@@ -65,8 +65,10 @@ html[data-theme="dark"] .badge{color:var(--gold-2)}
 .topbar{position:fixed;top:0;left:0;right:0;z-index:120;display:flex;align-items:center;justify-content:space-between;padding:12px 4%;transition:.3s}
 .topbar.scrolled{background:rgba(30,30,30,.92);background:color-mix(in srgb,var(--blue-deep) 92%,transparent);backdrop-filter:blur(10px);box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .logo{color:#fff;font-weight:900;font-size:1.25rem;display:flex;align-items:center;gap:10px}
-.logo .mark{width:40px;height:40px;border-radius:12px;background:var(--gold);color:#032630;display:grid;place-items:center;font-size:1.2rem;font-weight:900}
-.logo small{display:block;font-size:.68rem;font-weight:700;color:#d3f2ff;line-height:1.2}
+.logo .mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--blue-2),var(--blue-dark) 72%);color:var(--gold);display:grid;place-items:center;border:1px solid rgba(255,255,255,.28);box-shadow:0 8px 20px rgba(0,20,60,.35),inset 0 1px 0 rgba(255,255,255,.25)}
+.logo .mark svg{width:23px;height:23px;display:block}
+.logo small{display:block;font-size:.82rem;font-weight:900;letter-spacing:.18em;color:#fff;line-height:1.3}
+.logo small b{color:var(--gold);font-weight:900}
 .menu-btn{background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.5);color:#fff;border-radius:12px;width:48px;height:48px;display:grid;place-items:center}
 .menu-btn svg{width:24px;height:24px}
 .topnav{display:none;align-items:center;gap:2px}
@@ -125,7 +127,7 @@ html[data-theme="dark"] .sidebar nav a:hover,.sidebar nav a.active{color:var(--g
 .hero-dot{position:absolute;border-radius:50%;background:rgba(255,255,255,.5);pointer-events:none;animation:dotFloat linear infinite;z-index:0}
 @keyframes dotFloat{0%{transform:translateY(0);opacity:0}12%{opacity:.85}88%{opacity:.6}100%{transform:translateY(-110px);opacity:0}}
 .hero-anim{animation:heroUp .85s cubic-bezier(.22,1,.36,1) both}
-.hero-anim.d1{animation-delay:.08s}.hero-anim.d2{animation-delay:.18s}.hero-anim.d3{animation-delay:.3s}.hero-anim.d4{animation-delay:.42s}.hero-anim.d5{animation-delay:.55s}
+.hero-anim.d1{animation-delay:.08s}.hero-anim.db{animation-delay:.13s}.hero-anim.d2{animation-delay:.18s}.hero-anim.d3{animation-delay:.3s}.hero-anim.d4{animation-delay:.42s}.hero-anim.d5{animation-delay:.55s}
 @keyframes heroUp{from{opacity:0;transform:translateX(-52px);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;position:relative;z-index:1}
 .hero .welcome{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);padding:6px 18px;border-radius:999px;font-weight:700;font-size:.92rem;backdrop-filter:blur(6px)}
@@ -401,7 +403,7 @@ html[data-theme="dark"] #gearBtn{color:var(--gold-2)}
 <div id="progress"></div>
 
 <header class="topbar" id="topbar">
-  <a class="logo" href="#home"><span class="mark">ع</span><span><span data-i18n="brand">عبدالعزيز الإمام</span><small data-i18n="brandSub">مطور واجهات أمامية</small></span></a>
+  <a class="logo" href="#home"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.5 3.5h12.1l2.9 2.9v1.1H8.6v2.8h5.3l2.5 1.7-2.5 1.7H8.6v2.8h10.9v1.1l-2.9 2.9H4.5z"/><circle cx="19.6" cy="12" r="1.5" fill="#fff"/></svg></span><span><small dir="ltr">Ezoo<b>-Tech</b></small></span></a>
   <nav class="topnav" aria-label="التنقل الرئيسي">
     <a href="#home" data-i18n="navHome">الرئيسية</a>
     <a href="#about" data-i18n="navAbout">عني</a>
@@ -703,7 +705,10 @@ var I18N = {
  ar:{brand:'عبدالعزيز الإمام',brandSub:'مطور واجهات أمامية',navHome:'الرئيسية',navAbout:'عني',navServices:'خدماتي',navWorks:'أعمالي',navContact:'تواصل معي',langLabel:'اللغة',sideCta:'تواصل معي الآن',welcome:'مرحباً بك في موقعي الشخصي',heroName:'عبدالعزيز الإمام',rolePrefix:'أنا',heroLead:'أبني مواقع سريعة ومتجاوبة بـ HTML و CSS و JavaScript، وأصمم منيوهات إلكترونية تفاعلية للمطاعم والكافيهات تساعد أصحابها يستقبلوا طلبات أكثر بسهولة.',heroCta1:'تواصل معي',heroCta2:'أعمالي',hs1:'مشاريع منجزة',hs2:'خدمات أقدمها',hs3:'تقنيات أعمل بها',photoRole:'مطور واجهات أمامية',photoBadge:'مشاريع منجزة',aboutBadge:'عني',aboutTitle:'من أنا؟',aboutSub:'مطور واجهات أمامية من السودان، أحوّل الأفكار والتصاميم إلى مواقع سريعة ومتجاوبة مع كل الشاشات',aboutH1:'خبرتي في تطوير الويب',aboutP1:'أنا عبدالعزيز الإمام، مطور واجهات أمامية بخبرة عملية في لغات الويب الأساسية: HTML و CSS و JavaScript. أبني بها مواقع سريعة ومتجاوبة مع كل الشاشات وتجارب تفاعلية سلسة، لأن هدفي أن أبني منتجات حقيقية يستخدمها الناس، لا مجرد صفحات تجريبية.',svcBadge:'خدماتي',svcTitle:'ماذا أقدم لك؟',svcSub:'خدمات تطوير واجهات ومنيوهات إلكترونية بكود نظيف ومنظم وسهل التعديل',helpTxt:'دعني أساعدك في اختيار الخدمة المناسبة',helpCta:'تواصل عبر الواتساب',workBadge:'أعمالي',workTitle:'معرض أعمالي',workSub:'مشاريع حقيقية بنيتها من الصفر، اضغط على أي مشروع لعرض تفاصيله',contactBadge:'تواصل معي',contactTitle:'عندك مشروع؟ خلينا نتكلم',contactSub:'اطلب خدمة المناسبة لك أو اسأل عن أي خدمة، وأرد عليك بأسرع ما يمكن',cWays:'قنوات التواصل',cWaysP:'انضم لمجتمع الواتساب التعليمي، أو راسلني بخصوص خدمة محددة من نموذج الطلب، وتجد أيقونات واتساب وفيسبوك في أسفل الصفحة للتواصل المباشر.',cWaDirect:'واتساب',cWaBtn:'راسلني على واتساب',cFb:'فيسبوك: عبدالعزيز الإمام',cFbShort:'فيسبوك',cWhats:'مجتمع الواتساب: تعلم البرمجة والذكاء الاصطناعي مع عزوز',cSvc:'تصفح خدماتي الثماني واختر ما يناسبك',cWork:'شاهد أعمالي السابقة قبل أن تطلب',formTitle:'نموذج طلب خدمة',formSub:'املأ النموذج واضغط إرسال الرسالة ليفتح واتساب ويرسل طلبك مباشرة.',fName:'الاسم',fService:'الخدمة المطلوبة',fMsg:'تفاصيل المشروع',fBtn:'إرسال الرسالة',footP:'مطور واجهات أمامية من السودان. أبني مواقع ومنيوهات إلكترونية سريعة ومتجاوبة، وأشارك رحلة تعلم البرمجة مع المبتدئين.',footLinks:'روابط سريعة',footSvc:'أبرز الخدمات',footS1:'تطوير واجهات الويب',footS2:'منيو إلكتروني تفاعلي',footS3:'صفحات هبوط',footS4:'مواقع شخصية',rights:'جميع الحقوق محفوظة',mClose:'إغلاق',mOrder:'اطلب هذه الخدمة الآن',setTitle:'الإعدادات',setTheme:'المظهر',setLight:'فاتح',setDark:'داكن',setColor:'اللون الرئيسي',setFont:'الخط',readMore:'اقرأ التفاصيل',orderSvc:'اطلب الخدمة',viewProject:'عرض المشروع',livePreview:'معاينة حية',svcDetails:'تفاصيل الخدمة',projectDetails:'تفاصيل المشروع',copied:'تم النسخ!',msgIntro:'طلب خدمة جديد',roles:['مطور واجهات أمامية','مصمم منيوهات إلكترونية']},
  en:{brand:'Abdalzyz Alemam',brandSub:'Front-End Developer',navHome:'Home',navAbout:'About',navServices:'Services',navWorks:'My Work',navContact:'Contact',langLabel:'Language',sideCta:'Contact Me Now',welcome:'Welcome to my personal website',heroName:'Abdalzyz Alemam',rolePrefix:'I am a',heroLead:'I build fast, responsive websites with HTML, CSS and JavaScript, and design interactive e-menus for restaurants and cafés that help owners receive more orders with ease.',heroCta1:'Contact Me',heroCta2:'My Work',hs1:'Completed projects',hs2:'Services offered',hs3:'Technologies I use',photoRole:'Front-End Developer',photoBadge:'Completed projects',aboutBadge:'About Me',aboutTitle:'Who Am I?',aboutSub:'A front-end developer from Sudan — I turn ideas and designs into fast, responsive websites for every screen',aboutH1:'My Experience in Web Development',aboutP1:'I am Abdalzyz Alemam, a front-end developer with hands-on experience in the core web languages: HTML, CSS and JavaScript. I use them to build fast websites that respond to every screen and smooth interactive experiences, because my goal is to build real products people actually use, not just practice pages.',svcBadge:'My Services',svcTitle:'What Can I Do For You?',svcSub:'Front-end development and e-menu services with clean, organised, easy-to-edit code',helpTxt:'Let me help you choose the right service',helpCta:'Chat on WhatsApp',workBadge:'My Work',workTitle:'Work Gallery',workSub:'Real projects I built from scratch — tap any project to see its details',contactBadge:'Contact',contactTitle:'Have a Project? Let\u2019s Talk',contactSub:'Order the service that fits you or ask about any service, and I will reply as soon as I can',cWays:'Contact Channels',cWaysP:'Join my educational WhatsApp community, or send a specific service request through the order form — you will also find WhatsApp and Facebook icons at the bottom of the page for direct contact.',cWaDirect:'WhatsApp',cWaBtn:'Message me on WhatsApp',cFb:'Facebook: Abdalzyz Alemam',cFbShort:'Facebook',cWhats:'WhatsApp community: Learn Programming & AI with Azouz',cSvc:'Browse my eight services and pick what fits you',cWork:'See my previous work before you order',formTitle:'Service Order Form',formSub:'Fill in the form and press Send the Message to open WhatsApp and send your request directly.',fName:'Name',fService:'Requested service',fMsg:'Project details',fBtn:'Send the Message',footP:'A front-end developer from Sudan. I build fast, responsive websites and e-menus, and share the programming learning journey with beginners.',footLinks:'Quick Links',footSvc:'Top Services',footS1:'Front-End Development',footS2:'Interactive E-Menu',footS3:'Landing Pages',footS4:'Personal Websites',rights:'All rights reserved',mClose:'Close',mOrder:'Order This Service Now',setTitle:'Settings',setTheme:'Theme',setLight:'Light',setDark:'Dark',setColor:'Primary Color',setFont:'Font',readMore:'Read details',orderSvc:'Order service',viewProject:'View project',livePreview:'Live Preview',svcDetails:'Service details',projectDetails:'Project details',copied:'Copied!',msgIntro:'New service request',roles:['Front-End Developer','Interactive E-Menu Designer']}
 };
-var lang = 'en';
+/* Default language is Arabic for new visitors; a previously saved choice
+   (st.lang in abdalzyzSettings, applied to <html lang> by the head boot
+   script) is respected. */
+var lang = (document.documentElement.getAttribute('lang') === 'en') ? 'en' : 'ar';
 var T = function(k){ return I18N[lang][k]; };
 
 /* ============ RENDER ============ */
@@ -771,6 +776,8 @@ function setLang(l){
   document.documentElement.lang = l;
   document.documentElement.dir = (l==='ar') ? 'rtl' : 'ltr';
   document.title = (l==='ar') ? 'عبدالعزيز الإمام — مطور واجهات أمامية' : 'Abdalzyz Alemam — Front-End Developer';
+  /* Remember the visitor's language choice alongside the other settings */
+  if(typeof siteSettings !== 'undefined'){ siteSettings.lang = l; saveSettings(); }
   applyLang();
 }
 
@@ -980,7 +987,8 @@ var COLOR_NAMES = {
 var siteSettings = {
   theme: document.documentElement.getAttribute('data-theme') || 'light',
   color: document.documentElement.getAttribute('data-color') || 'cyan',
-  font: document.documentElement.getAttribute('data-font') || 'almarai'
+  font: document.documentElement.getAttribute('data-font') || 'almarai',
+  lang: lang
 };
 function saveSettings(){ try{ localStorage.setItem(SETTINGS_KEY, JSON.stringify(siteSettings)); }catch(e){} }
 function applySettings(){
@@ -1071,7 +1079,7 @@ bindDynamic = function(){ _origBind(); bindTilt(); setTimeout(checkInView, 60); 
 
 /* ============ INIT ============ */
 createHeroDots();
-applyLang();
+setLang(lang);
 bindTilt();
 </script>
 </body>
