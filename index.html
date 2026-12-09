@@ -1,16 +1,16 @@
 <!doctype html>
-<html lang="ar" dir="rtl" data-theme="light" data-color="blue" data-font="cairo">
+<html lang="en" dir="ltr" data-theme="light" data-color="cyan" data-font="almarai">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>عبدالعزيز الإمام — مطور واجهات أمامية</title>
+<title>Abdalzyz Alemam — Front-End Developer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Cairo:wght@400;600;700;800;900&family=Readex+Pro:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
 <script>
-(function(){try{var st=JSON.parse(localStorage.getItem('abdalzyzSettings')||'{}');var d=document.documentElement;d.setAttribute('data-theme',['light','dark'].indexOf(st.theme)>=0?st.theme:'light');d.setAttribute('data-color',['blue','cyan','gray','gold'].indexOf(st.color)>=0?st.color:'blue');d.setAttribute('data-font',st.font||'cairo');}catch(e){}})();
+(function(){try{var st=JSON.parse(localStorage.getItem('abdalzyzSettings')||'{}');var d=document.documentElement;d.setAttribute('data-theme',['light','dark'].indexOf(st.theme)>=0?st.theme:'light');d.setAttribute('data-color',['blue','cyan','gray','gold'].indexOf(st.color)>=0?st.color:'cyan');d.setAttribute('data-font',st.font||'almarai');}catch(e){}})();
 </script>
 <style>
 :root{
@@ -19,7 +19,7 @@
   --gold:#00ffff; --gold-2:#6ff7ff; --gold-dark:#008193;
   --ink:#14232e; --muted:#54687a; --bg:#f2f8ff; --card:#ffffff; --line:#d7e7f7;
   --soft:#e6f3ff; --shadow:0 18px 40px rgba(0,70,160,.12);
-  --radius:20px; --font:"Cairo";
+  --radius:20px; --font:"Almarai";
   color-scheme:light;
 }
 /* Settings colour options — all derived from the Tech Innovation palette so any choice stays harmonious */
@@ -146,7 +146,7 @@ html[data-theme="dark"] .sidebar nav a:hover,.sidebar nav a.active{color:var(--g
 .photo-ring{position:relative;width:min(320px,78vw);aspect-ratio:1;border-radius:50%;padding:10px;background:linear-gradient(150deg,var(--gold),color-mix(in srgb,var(--gold) 30%,#ffffff),var(--gold-dark));background-size:200% 200%;animation:ringShine 6s ease infinite,floatY 6s ease-in-out infinite;box-shadow:0 30px 60px rgba(0,0,0,.35);will-change:transform}
 @keyframes ringShine{0%,100%{background-position:0% 40%}50%{background-position:90% 60%}}
 @keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-.photo-inner{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover}
+.photo-inner{display:block;width:100%;height:100%;margin:0 auto;border-radius:50%;object-fit:cover;object-position:center center}
 .photo-badge{position:absolute;bottom:14px;inset-inline-start:-8px;background:#fff;color:var(--ink);border-radius:16px;padding:10px 18px;box-shadow:0 16px 34px rgba(0,0,0,.3);text-align:center}
 .photo-badge .num{font-size:1.45rem;font-weight:900;color:var(--blue);line-height:1.1}
 .photo-badge .lbl{font-size:.78rem;font-weight:700;color:#59637f}
@@ -292,10 +292,14 @@ html[data-theme="dark"] .modal .m-ic svg{stroke:var(--gold-2)}
 .reveal.rv-left{transform:translateX(-88px)}
 .reveal.rv-zoom{transform:translateX(-56px) scale(.96)}
 .reveal.in{opacity:1;transform:none;filter:blur(0)}
-/* Fade Up — service cards rise from below on scroll (overrides the side-slide reveal for .svc only) */
-.svc.fade-up{opacity:0;transform:translateY(30px);filter:none;transition:opacity .6s ease,transform .6s cubic-bezier(.22,1,.36,1),background-color .5s ease,border-color .5s ease,color .4s ease,box-shadow .35s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--i,0)*.12s)}
+/* Fade Up — service cards rise from below on scroll, one after another with a
+   graduated stagger (overrides the side-slide reveal for .svc only).
+   Cards start hidden below and animate in when the services section is
+   scrolled into view; a fast safety net (see scheduleSvcFallback and the
+   reveal sweep in the script) guarantees they can never stay hidden. */
+.svc.fade-up{opacity:0;transform:translateY(46px);filter:none;transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1),background-color .5s ease,border-color .5s ease,color .4s ease,box-shadow .35s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--i,0)*.13s)}
 .svc.fade-up.in{opacity:1;transform:translateY(0)}
-.svc.fade-up.in:hover{transform:translateY(-7px)}
+.svc.fade-up.in:hover{transform:translateY(-7px);transition-delay:0s}
 @media (prefers-reduced-motion: reduce){
   .svc.fade-up{opacity:1;transform:none}
 }
@@ -406,7 +410,7 @@ html[data-theme="dark"] #gearBtn{color:var(--gold-2)}
     <a href="#contact" data-i18n="navContact">تواصل معي</a>
   </nav>
   <div class="top-actions">
-    <button class="top-lang" id="topLangBtn" aria-label="Switch language">EN</button>
+    <button class="top-lang" id="topLangBtn" aria-label="Switch language">عربي</button>
     <button class="menu-btn" id="menuBtn" aria-label="القائمة">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
     </button>
@@ -428,8 +432,8 @@ html[data-theme="dark"] #gearBtn{color:var(--gold-2)}
   </nav>
   <div class="side-label" data-i18n="langLabel">اللغة</div>
   <div class="lang-row">
-    <button id="langAr" class="on">العربية</button>
-    <button id="langEn">English</button>
+    <button id="langAr">العربية</button>
+    <button id="langEn" class="on">English</button>
   </div>
   <div class="side-cta">
     <a class="btn btn-gold btn-block" href="#contact" data-i18n="sideCta">تواصل معي الآن</a>
@@ -699,7 +703,7 @@ var I18N = {
  ar:{brand:'عبدالعزيز الإمام',brandSub:'مطور واجهات أمامية',navHome:'الرئيسية',navAbout:'عني',navServices:'خدماتي',navWorks:'أعمالي',navContact:'تواصل معي',langLabel:'اللغة',sideCta:'تواصل معي الآن',welcome:'مرحباً بك في موقعي الشخصي',heroName:'عبدالعزيز الإمام',rolePrefix:'أنا',heroLead:'أبني مواقع سريعة ومتجاوبة بـ HTML و CSS و JavaScript، وأصمم منيوهات إلكترونية تفاعلية للمطاعم والكافيهات تساعد أصحابها يستقبلوا طلبات أكثر بسهولة.',heroCta1:'تواصل معي',heroCta2:'أعمالي',hs1:'مشاريع منجزة',hs2:'خدمات أقدمها',hs3:'تقنيات أعمل بها',photoRole:'مطور واجهات أمامية',photoBadge:'مشاريع منجزة',aboutBadge:'عني',aboutTitle:'من أنا؟',aboutSub:'مطور واجهات أمامية من السودان، أحوّل الأفكار والتصاميم إلى مواقع سريعة ومتجاوبة مع كل الشاشات',aboutH1:'خبرتي في تطوير الويب',aboutP1:'أنا عبدالعزيز الإمام، مطور واجهات أمامية بخبرة عملية في لغات الويب الأساسية: HTML و CSS و JavaScript. أبني بها مواقع سريعة ومتجاوبة مع كل الشاشات وتجارب تفاعلية سلسة، لأن هدفي أن أبني منتجات حقيقية يستخدمها الناس، لا مجرد صفحات تجريبية.',svcBadge:'خدماتي',svcTitle:'ماذا أقدم لك؟',svcSub:'خدمات تطوير واجهات ومنيوهات إلكترونية بكود نظيف ومنظم وسهل التعديل',helpTxt:'دعني أساعدك في اختيار الخدمة المناسبة',helpCta:'تواصل عبر الواتساب',workBadge:'أعمالي',workTitle:'معرض أعمالي',workSub:'مشاريع حقيقية بنيتها من الصفر، اضغط على أي مشروع لعرض تفاصيله',contactBadge:'تواصل معي',contactTitle:'عندك مشروع؟ خلينا نتكلم',contactSub:'اطلب خدمة المناسبة لك أو اسأل عن أي خدمة، وأرد عليك بأسرع ما يمكن',cWays:'قنوات التواصل',cWaysP:'انضم لمجتمع الواتساب التعليمي، أو راسلني بخصوص خدمة محددة من نموذج الطلب، وتجد أيقونات واتساب وفيسبوك في أسفل الصفحة للتواصل المباشر.',cWaDirect:'واتساب',cWaBtn:'راسلني على واتساب',cFb:'فيسبوك: عبدالعزيز الإمام',cFbShort:'فيسبوك',cWhats:'مجتمع الواتساب: تعلم البرمجة والذكاء الاصطناعي مع عزوز',cSvc:'تصفح خدماتي الثماني واختر ما يناسبك',cWork:'شاهد أعمالي السابقة قبل أن تطلب',formTitle:'نموذج طلب خدمة',formSub:'املأ النموذج واضغط إرسال الرسالة ليفتح واتساب ويرسل طلبك مباشرة.',fName:'الاسم',fService:'الخدمة المطلوبة',fMsg:'تفاصيل المشروع',fBtn:'إرسال الرسالة',footP:'مطور واجهات أمامية من السودان. أبني مواقع ومنيوهات إلكترونية سريعة ومتجاوبة، وأشارك رحلة تعلم البرمجة مع المبتدئين.',footLinks:'روابط سريعة',footSvc:'أبرز الخدمات',footS1:'تطوير واجهات الويب',footS2:'منيو إلكتروني تفاعلي',footS3:'صفحات هبوط',footS4:'مواقع شخصية',rights:'جميع الحقوق محفوظة',mClose:'إغلاق',mOrder:'اطلب هذه الخدمة الآن',setTitle:'الإعدادات',setTheme:'المظهر',setLight:'فاتح',setDark:'داكن',setColor:'اللون الرئيسي',setFont:'الخط',readMore:'اقرأ التفاصيل',orderSvc:'اطلب الخدمة',viewProject:'عرض المشروع',livePreview:'معاينة حية',svcDetails:'تفاصيل الخدمة',projectDetails:'تفاصيل المشروع',copied:'تم النسخ!',msgIntro:'طلب خدمة جديد',roles:['مطور واجهات أمامية','مصمم منيوهات إلكترونية']},
  en:{brand:'Abdalzyz Alemam',brandSub:'Front-End Developer',navHome:'Home',navAbout:'About',navServices:'Services',navWorks:'My Work',navContact:'Contact',langLabel:'Language',sideCta:'Contact Me Now',welcome:'Welcome to my personal website',heroName:'Abdalzyz Alemam',rolePrefix:'I am a',heroLead:'I build fast, responsive websites with HTML, CSS and JavaScript, and design interactive e-menus for restaurants and cafés that help owners receive more orders with ease.',heroCta1:'Contact Me',heroCta2:'My Work',hs1:'Completed projects',hs2:'Services offered',hs3:'Technologies I use',photoRole:'Front-End Developer',photoBadge:'Completed projects',aboutBadge:'About Me',aboutTitle:'Who Am I?',aboutSub:'A front-end developer from Sudan — I turn ideas and designs into fast, responsive websites for every screen',aboutH1:'My Experience in Web Development',aboutP1:'I am Abdalzyz Alemam, a front-end developer with hands-on experience in the core web languages: HTML, CSS and JavaScript. I use them to build fast websites that respond to every screen and smooth interactive experiences, because my goal is to build real products people actually use, not just practice pages.',svcBadge:'My Services',svcTitle:'What Can I Do For You?',svcSub:'Front-end development and e-menu services with clean, organised, easy-to-edit code',helpTxt:'Let me help you choose the right service',helpCta:'Chat on WhatsApp',workBadge:'My Work',workTitle:'Work Gallery',workSub:'Real projects I built from scratch — tap any project to see its details',contactBadge:'Contact',contactTitle:'Have a Project? Let\u2019s Talk',contactSub:'Order the service that fits you or ask about any service, and I will reply as soon as I can',cWays:'Contact Channels',cWaysP:'Join my educational WhatsApp community, or send a specific service request through the order form — you will also find WhatsApp and Facebook icons at the bottom of the page for direct contact.',cWaDirect:'WhatsApp',cWaBtn:'Message me on WhatsApp',cFb:'Facebook: Abdalzyz Alemam',cFbShort:'Facebook',cWhats:'WhatsApp community: Learn Programming & AI with Azouz',cSvc:'Browse my eight services and pick what fits you',cWork:'See my previous work before you order',formTitle:'Service Order Form',formSub:'Fill in the form and press Send the Message to open WhatsApp and send your request directly.',fName:'Name',fService:'Requested service',fMsg:'Project details',fBtn:'Send the Message',footP:'A front-end developer from Sudan. I build fast, responsive websites and e-menus, and share the programming learning journey with beginners.',footLinks:'Quick Links',footSvc:'Top Services',footS1:'Front-End Development',footS2:'Interactive E-Menu',footS3:'Landing Pages',footS4:'Personal Websites',rights:'All rights reserved',mClose:'Close',mOrder:'Order This Service Now',setTitle:'Settings',setTheme:'Theme',setLight:'Light',setDark:'Dark',setColor:'Primary Color',setFont:'Font',readMore:'Read details',orderSvc:'Order service',viewProject:'View project',livePreview:'Live Preview',svcDetails:'Service details',projectDetails:'Project details',copied:'Copied!',msgIntro:'New service request',roles:['Front-End Developer','Interactive E-Menu Designer']}
 };
-var lang = 'ar';
+var lang = 'en';
 var T = function(k){ return I18N[lang][k]; };
 
 /* ============ RENDER ============ */
@@ -717,7 +721,7 @@ function renderDynamic(){
     return '<div class="stat-row reveal rv-left" style="--i:'+i+'"><div class="ic">'+IC[s.icon]+'</div><div><div class="num"><span class="count" data-count="'+val+'">0</span>'+s.suffix+'</div><div class="lbl">'+s[lang]+'</div></div></div>';
   }).join('');
   document.getElementById('svcGrid').innerHTML = SERVICES.map(function(s,i){
-    return '<article class="svc reveal fade-up tilt" style="--i:'+(i%3)+'"><span class="no">'+String(i+1).padStart(2,'0')+'</span><div class="ic">'+IC[s.icon]+'</div><h3>'+s[lang].t+'</h3><p>'+s[lang].s+'</p><div class="row"><button class="link-btn" data-svc="'+i+'">'+T('readMore')+'</button><button class="mini-btn" data-svc-order="'+i+'">'+T('orderSvc')+'</button></div></article>';
+    return '<article class="svc reveal fade-up tilt" style="--i:'+i+'"><span class="no">'+String(i+1).padStart(2,'0')+'</span><div class="ic">'+IC[s.icon]+'</div><h3>'+s[lang].t+'</h3><p>'+s[lang].s+'</p><div class="row"><button class="link-btn" data-svc="'+i+'">'+T('readMore')+'</button><button class="mini-btn" data-svc-order="'+i+'">'+T('orderSvc')+'</button></div></article>';
   }).join('');
   document.getElementById('workFilters').innerHTML = FILTERS.map(function(f,i){
     return '<button data-filter="'+f.k+'" class="'+(i===0?'on':'')+'">'+f[lang]+'</button>';
@@ -745,6 +749,7 @@ function renderDynamic(){
   }).join('');
   bindDynamic();
   observeCounts();
+  scheduleSvcFallback();
 }
 
 function applyLang(){
@@ -801,11 +806,34 @@ function checkInView(){
     if(!counted.has(el) && inView(el, 10)){ counted.add(el); animateCount(el); }
   });
   document.querySelectorAll('.reveal:not(.in)').forEach(function(el){
-    if(inView(el, 200)){ el.classList.add('in'); setTimeout(function(){ el.style.transitionDelay='0ms'; }, 950); }
+    if(inView(el, 200)){
+      el.classList.add('in');
+      /* Service cards cascade with a graduated stagger (delay up to ~0.9s plus
+         the 0.7s rise), so clear their delay only after the cascade finished;
+         clearing it earlier would cut the last cards' rise short. */
+      var clearAfter = el.classList.contains('fade-up') ? 2100 : 950;
+      setTimeout(function(){ el.style.transitionDelay='0ms'; }, clearAfter);
+    }
   });
 }
 window.addEventListener('scroll', checkInView, {passive:true});
 window.addEventListener('resize', checkInView);
+/* Safety net for the service cards: they must never stay hidden. The scroll
+   check above is the primary trigger (staggered Fade Up on scroll into view),
+   but if it has not fired shortly after the cards are rendered — for any
+   reason, e.g. a full-page preview capture that never really scrolls —
+   reveal them all automatically, with the same per-card stagger (their CSS
+   transition-delay still applies). The delay must stay well inside the
+   preview capture window: the old 4000ms fired after the shot was taken,
+   which is why the cards stayed invisible in previews. Re-armed on every
+   render (e.g. after a language switch rebuilds the cards). */
+var svcFallbackTimer = null;
+function scheduleSvcFallback(){
+  if(svcFallbackTimer) clearTimeout(svcFallbackTimer);
+  svcFallbackTimer = setTimeout(function(){
+    document.querySelectorAll('.svc.fade-up:not(.in)').forEach(function(el){ el.classList.add('in'); });
+  }, 1400);
+}
 var checkTicks = 0;
 var checkInt = setInterval(function(){
   checkInView();
@@ -816,6 +844,14 @@ var checkInt = setInterval(function(){
    count-up stays noticeable in the hero, About stats and stats strip.
    The reveal sweep below only guarantees section visibility. */
 setTimeout(function(){
+  /* Final guarantee for every reveal element, service cards included: the
+     cards' real class is "svc reveal fade-up tilt", and this sweep used to
+     exclude them with :not(.fade-up) — leaving them dependent on the old
+     4000ms fallback that fired after preview captures were taken, so they
+     rendered in the DOM but stayed invisible in screenshots. The staggered
+     Fade Up still plays on scroll via checkInView long before this sweep
+     for anyone who scrolls to the section; the sweep (and the faster
+     scheduleSvcFallback net) only fires for cards still hidden. */
   document.querySelectorAll('.reveal:not(.in)').forEach(function(el){ el.classList.add('in'); });
 }, 2600);
 
@@ -838,14 +874,25 @@ function startType(){
   tick();
 }
 
+/* ============ WHATSAPP ORDER MESSAGE (per service, in the current page language) ============ */
+function serviceOrderUrl(s){
+  var name = s[lang].t;
+  var msg = (lang === 'ar')
+    ? 'السلام عليكم، عايز أطلب خدمة ' + name + '، ممكن تفاصيل الخدمة والسعر والمدة؟'
+    : 'Hello, I would like to order the "' + name + '" service. Could you share the details, price, and duration?';
+  return 'https://wa.me/249903670585?text=' + encodeURIComponent(msg);
+}
+
 /* ============ MODAL ============ */
 var modalWrap = document.getElementById('modalWrap');
-function openModal(icon, label, title, body, showOrder){
+function openModal(icon, label, title, body, showOrder, orderUrl){
   document.getElementById('mIcon').innerHTML = IC[icon] || IC.code;
   document.getElementById('mLabel').textContent = label;
   document.getElementById('mTitle').textContent = title;
   document.getElementById('mBody').textContent = body;
-  document.getElementById('mOrderBtn').style.display = showOrder ? '' : 'none';
+  var orderBtn = document.getElementById('mOrderBtn');
+  orderBtn.style.display = showOrder ? '' : 'none';
+  orderBtn.href = orderUrl || 'https://wa.me/249903670585';
   modalWrap.classList.add('open');
   document.body.style.overflow = 'hidden';
 }
@@ -859,12 +906,13 @@ function bindDynamic(){
   document.querySelectorAll('[data-svc]').forEach(function(b){
     b.addEventListener('click', function(){
       var s = SERVICES[+b.getAttribute('data-svc')];
-      openModal(s.icon, T('svcDetails'), s[lang].t, s[lang].d, true);
+      openModal(s.icon, T('svcDetails'), s[lang].t, s[lang].d, true, serviceOrderUrl(s));
     });
   });
   document.querySelectorAll('[data-svc-order]').forEach(function(b){
     b.addEventListener('click', function(){
-      window.open('https://wa.me/249903670585', '_blank', 'noopener');
+      var s = SERVICES[+b.getAttribute('data-svc-order')];
+      window.open(serviceOrderUrl(s), '_blank', 'noopener');
     });
   });
   document.querySelectorAll('[data-work]').forEach(function(b){
@@ -931,8 +979,8 @@ var COLOR_NAMES = {
 };
 var siteSettings = {
   theme: document.documentElement.getAttribute('data-theme') || 'light',
-  color: document.documentElement.getAttribute('data-color') || 'blue',
-  font: document.documentElement.getAttribute('data-font') || 'cairo'
+  color: document.documentElement.getAttribute('data-color') || 'cyan',
+  font: document.documentElement.getAttribute('data-font') || 'almarai'
 };
 function saveSettings(){ try{ localStorage.setItem(SETTINGS_KEY, JSON.stringify(siteSettings)); }catch(e){} }
 function applySettings(){
