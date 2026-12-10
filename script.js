@@ -1,3 +1,4 @@
+
 /* ============ ICONS (inline SVG) ============ */
 var IC = {
   code:'<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>',
@@ -29,14 +30,12 @@ var SERVICES = [
   en:{t:'Landing Pages', s:'A focused landing page with one goal: turning visitors into customers or subscribers.', d:'I design landing pages with one clear message: a strong headline, ordered benefits, testimonials, and a prominent call-to-action placed where it matters.\nIdeal for launching a product, a new service, or a marketing campaign, with fast loading because every second of delay costs you customers.'}},
  {icon:'cart', ar:{t:'متاجر وعرض منتجات', s:'صفحات عرض منتجات بسلة شراء وتفاعلات جذابة، مثل متجر لوميا.', d:'أبني واجهات متاجر تعرض المنتجات بصور وأسعار وتقييمات، مع فلترة حسب القسم وسلة شراء كاملة وتفاعلات ممتعة مثل طيران المنتج إلى السلة عند الإضافة.\nمناسبة للمنتجات النسائية والإكسسوارات والعطور وأي كتالوج منتجات تريد بيعه بشكل أنيق.'},
   en:{t:'Stores & Product Showcases', s:'Product showcase pages with a cart and delightful interactions, like the LUMÉA store.', d:'I build store front-ends that present products with photos, prices and ratings, category filtering, a full shopping cart, and delightful touches like the product flying to the cart when added.\nPerfect for women\u2019s products, accessories, perfumes, and any product catalogue you want to sell elegantly.'}},
- {icon:'user', ar:{t:'مواقع شخصية', s:'موقع شخصي يعرض أعمالك وخدماتك بشكل احترافي، مثل هذا الموقع.', d:'أصمم موقعاً شخصياً متكاملاً: قسم بطل لافت، نبذة عنك، خدماتك، معرض أعمال مع فلترة، إحصائيات متحركة، مدونة، وقسم تواصل.\nالموقع ثنائي اللغة (عربي/إنجليزي) عند الحاجة، ومتجاوب بالكامل مع الجوال، بحيث يترك انطباعاً احترافياً عند كل عميل محتمل.'},
-  en:{t:'Personal Portfolio Sites', s:'A personal site that presents your work and services professionally, like this one.', d:'I design complete personal sites: a striking hero, an about section, your services, a filterable work gallery, animated stats, a blog, and a contact section.\nBilingual (Arabic/English) when needed and fully responsive, so every potential client gets a professional first impression.'}},
+ {icon:'user', ar:{t:'مواقع شخصية', s:'موقع شخصي يعرض أعمالك وخدماتك بشكل احترافي، مثل هذا الموقع.', d:'أصمم موقعاً شخصياً متكاملاً: قسم بطل لافت، نبذة عنك، خدماتك، معرض أعمال مع فلترة، إحصائيات متحركة، وقسم تواصل.\nالموقع ثنائي اللغة (عربي/إنجليزي) عند الحاجة، ومتجاوب بالكامل مع الجوال، بحيث يترك انطباعاً احترافياً عند كل عميل محتمل.'},
+  en:{t:'Personal Portfolio Sites', s:'A personal site that presents your work and services professionally, like this one.', d:'I design complete personal sites: a striking hero, an about section, your services, a filterable work gallery, animated stats, and a contact section.\nBilingual (Arabic/English) when needed and fully responsive, so every potential client gets a professional first impression.'}},
  {icon:'gauge', ar:{t:'تحسين السرعة وتجربة المستخدم', s:'تسريع موقعك الحالي وترتيب تجربة التصفح حتى لا يهرب الزوار.', d:'أراجع موقعك الحالي وأحسّن ما يبطئه: ضغط الصور، ترتيب تحميل الملفات، وإصلاح مشاكل العرض على الجوال.\nوأعيد ترتيب العناصر بحيث يصل الزائر لما يريده في أقل عدد من الخطوات، لأن التجربة السلسة تعني بقاء أطول وتحويلاً أعلى.'},
   en:{t:'Speed & UX Improvement', s:'Speeding up your current site and smoothing the browsing experience so visitors stay.', d:'I audit your existing site and fix what slows it down: image compression, asset loading order, and mobile display issues.\nI also reorganise elements so visitors reach what they want in fewer steps, because a smooth experience means longer visits and higher conversion.'}},
  {icon:'pen', ar:{t:'تحويل التصميم إلى كود', s:'عندك تصميم جاهز؟ أحوّله إلى صفحات حقيقية تعمل في المتصفح.', d:'ترسل لي التصميم (صورة أو ملف Figma) وأحوّله إلى كود HTML و CSS و JavaScript مطابق للأصل، متجاوب مع كل الشاشات.\nأهتم بالتفاصيل الصغيرة: المسافات، الألوان، الخطوط، وحالات الأزرار، حتى يخرج التنفيذ نسخة حية من تصميمك.'},
   en:{t:'Design to Code', s:'Have a ready design? I turn it into real pages that run in the browser.', d:'Send me your design (an image or a Figma file) and I convert it into matching HTML, CSS and JavaScript code, responsive on every screen.\nI care about the small details: spacing, colours, fonts and button states, so the result is a living copy of your design.'}},
- {icon:'wrench', ar:{t:'صيانة ودعم المواقع', s:'تعديلات وإصلاحات وتحديثات لموقعك الحالي بدون إعادة بنائه.', d:'إذا كان عندك موقع قائم ويحتاج تعديل نصوص أو صور، إضافة قسم جديد، إصلاح عرض الجوال، أو معالجة أخطاء — أتولى ذلك بدون الحاجة لإعادة البناء من الصفر.\nتشمل الخدمة أيضاً التأكد من عمل الروابط والنماذج وروابط التواصل بشكل صحيح.'},
-  en:{t:'Website Maintenance & Support', s:'Edits, fixes and updates for your existing site without rebuilding it.', d:'If your site needs text or image edits, a new section, mobile display fixes, or bug repairs, I handle it without rebuilding from scratch.\nThe service also includes verifying that links, forms and contact buttons all work correctly.'}},
  {icon:'compass', ar:{t:'استشارة بداية مشروع ويب', s:'خطة واضحة قبل أن تصرف جنيهاً واحداً على موقعك.', d:'جلسة استشارية نراجع فيها فكرة مشروعك: ما الصفحات التي تحتاجها فعلاً، ما التقنية المناسبة، وكم مرحلة يحتاج التنفيذ.\nتخرج بخطة مكتوبة مرتبة الأولويات، تساعدك تبدأ صغيراً وبدون تشتت — نفس المبدأ الذي أطبقه على مشاريعي الخاصة.'},
   en:{t:'Web Project Kickoff Consulting', s:'A clear plan before you spend a single pound on your website.', d:'A consulting session where we review your project idea: which pages you actually need, the right technology, and how many phases the build takes.\nYou leave with a written, prioritised plan that helps you start small and focused — the same principle I apply to my own projects.'}}
 ];
@@ -50,76 +49,87 @@ var VALUES = [
 ];
 
 var ABOUT_STATS = [
- {icon:'brief', n:5, suffix:'+', ar:'مشاريع منجزة', en:'Completed projects'},
- {icon:'layers', n:9, suffix:'', ar:'خدمات أقدمها', en:'Services offered'},
- {icon:'code', n:6, suffix:'', ar:'تقنيات أعمل بها', en:'Technologies I use'},
+ {icon:'brief', n:1, suffix:'+', ar:'مشاريع منجزة', en:'Completed projects'},
+ {icon:'layers', n:8, suffix:'', ar:'خدمات أقدمها', en:'Services offered'},
+ {icon:'code', n:3, suffix:'', ar:'تقنيات أعمل بها', en:'Technologies I use'},
  {icon:'heart', n:100, suffix:'%', ar:'التزام بجودة العمل', en:'Commitment to quality'}
 ];
 
 var WORKS = [
- {cat:'apps', grad:'linear-gradient(140deg,#123bd8,#081f7e)', mark:'نبض', ar:{t:'نبض | NABD — حجز الأطباء', s:'منصة لحجز مواعيد الأطباء بالعربية، تعرض 8 أطباء تجريبيين مع البحث والحجز.', d:'منصة حجز أطباء بنيتها بالكامل بواجهة عربية RTL: قائمة أطباء مع التخصصات والتقييمات، بحث وفلترة، وخطوات حجز واضحة.\nالمشروع بنسخته التجريبية (ألفا): الحجوزات تجريبية للعرض، ويشمل خطة للتحقق من الحجوزات الوهمية عبر تأكيد واتساب وحدود للحجوزات المتكررة.'}, en:{t:'NABD — Doctor Booking', s:'An Arabic platform for booking doctor appointments, showcasing 8 demo doctors with search and booking.', d:'A doctor-booking platform I built with a full Arabic RTL interface: a doctors list with specialties and ratings, search and filtering, and clear booking steps.\nIt is an alpha demo: bookings are for demonstration, and it includes a plan against fake bookings via WhatsApp confirmation and repeat-booking limits.'}, tags:['HTML','CSS','JavaScript']},
- {cat:'stores', grad:'linear-gradient(140deg,#b98a1d,#7a5410)', mark:'LUMÉA', ar:{t:'لوميا | LUMÉA — متجر نسائي', s:'صفحة متجر لمنتجات النساء والإكسسوارات: حقائب ومجوهرات وعطور، مع سلة شراء كاملة.', d:'متجر إلكتروني أنيق لمنتجات النساء: أقسام للحقائب والمجوهرات والجمال والعطور والاكسسوارات، 6 منتجات بأسعار وتقييمات وفلترة حسب القسم.\nيشمل سلة شراء كاملة، عدّاد عرض ترويجي، آراء عميلات وأسئلة شائعة، وتفاعلات مثل طيران صورة المنتج إلى السلة ونبض زر المفضلة. اللغة الإنجليزية هي الأساسية مع زر للتبديل للعربية RTL.'}, en:{t:'LUMÉA — Women\u2019s Store', s:'A store page for women\u2019s products and accessories: bags, jewellery and perfumes, with a full cart.', d:'An elegant store for women\u2019s products: sections for bags, jewellery, beauty, perfumes and accessories, 6 products with prices, ratings and category filtering.\nIncludes a full shopping cart, a promo countdown, customer reviews and FAQs, plus interactions like the product image flying to the cart. English is the default with a switch to Arabic RTL.'}, tags:['HTML','CSS','JavaScript']},
- {cat:'stores', grad:'linear-gradient(140deg,#1a1a22,#3d2f05)', mark:'وهج', ar:{t:'وهج للعطور', s:'صفحة عطور فاخرة بهوية سوداء وذهبية شامبين، مع طلب مباشر.', d:'صفحة هبوط فاخرة لبراند عطور بهوية بصرية راقية: أسود عميق وذهبي شامبين وعاجي، ترويسة زجاجية داكنة، وبطل سينمائي بتكبير بطيء.\nبطاقات منتجات داكنة بخطوط ذهبية وأزرار طلب عاجية تتحول للذهبي عند التمرير، مع قسمي قصة البراند وطريقة الطلب.'}, en:{t:'Wahaj Perfumes', s:'A luxury perfume page with a black and champagne-gold identity and direct ordering.', d:'A luxury landing page for a perfume brand: deep black, champagne gold and ivory, a dark glass header, and a cinematic hero with a slow zoom.\nDark product cards with gold lines and ivory order buttons that turn gold on hover, plus brand-story and how-to-order sections.'}, tags:['HTML','CSS','JavaScript']},
- {cat:'menus', grad:'linear-gradient(140deg,#c2451e,#7e2408)', mark:'قنيف', ar:{t:'منيو مطعم قنيف الإلكتروني', s:'منيو تفاعلي لبيتزا وفطائر شامية: أقسام وبحث وتبديل لغة وطلب واتساب.', d:'منيو إلكتروني كامل لمطعم قنيف (بيتزا وفطائر شامية): أقسام تشمل الكل والفطائر الشامية والبيتزا والعصائر والطلبات.\nكل صنف بصورته وسعره، مع بحث فوري وزر تبديل لغة، ويعمل بسلاسة من الجوال أو الكمبيوتر — وهو نموذج العمل الذي أعرض به خدمة المناويو على منصة نفذلي.'}, en:{t:'Qanif Restaurant E-Menu', s:'An interactive menu for pizza and Sham pastries: categories, search, language toggle and WhatsApp ordering.', d:'A complete e-menu for Qanif restaurant (pizza and Sham pastries): categories including All, Sham pastries, Pizza, Juices and Orders.\nEvery item has a photo and price, with instant search and a language toggle, working smoothly on phone or computer — it is the sample I showcase for my e-menu service on Nafidhli.'}, tags:['HTML','CSS','JavaScript']},
- {cat:'apps', grad:'linear-gradient(140deg,#0e7a5f,#084c3b)', mark:'Life Core', ar:{t:'Life Core — تنظيم الحياة', s:'تطبيق متكامل لإدارة المهام والعادات والمالية والصحة في مكان واحد.', d:'تطبيق إدارة حياة متكامل: لوحة تحكم، مهام، عادات يومية، مالية وميزانية، وقسم صحة، مع تسجيل دخول وقاعدة بيانات.\nبنيت منه أيضاً نسخة جاهزة للنشر على Vercel بـ Next.js و TypeScript، بحيث تكون البيانات محفوظة ومتاحة من أي جهاز.'}, en:{t:'Life Core — Life Organiser', s:'A complete app for managing tasks, habits, finance and health in one place.', d:'A complete life-management app: a dashboard, tasks, daily habits, finance and budgeting, and a health section, with login and a database.\nI also built a Vercel-ready version with Next.js and TypeScript so data is saved and reachable from any device.'}, tags:['Next.js','TypeScript','Tailwind']}
+ {cat:'menus', grad:'linear-gradient(140deg,#00acc7,#0066ff)', mark:'قنيف', live:'https://menu-gniev.vercel.app', liveLabel:'workLink', ar:{t:'منيو مطعم قنيف الإلكتروني', s:'منيو تفاعلي لبيتزا وفطائر شامية: أقسام وبحث وتبديل لغة وطلب واتساب.', d:'منيو إلكتروني كامل لمطعم قنيف (بيتزا وفطائر شامية): أقسام تشمل الكل والفطائر الشامية والبيتزا والعصائر والطلبات.\nكل صنف بصورته وسعره، مع بحث فوري وزر تبديل لغة، ويعمل بسلاسة من الجوال أو الكمبيوتر — وهو نموذج العمل الذي أعرض به خدمة المناويو على منصة نفذلي.'}, en:{t:'Qanif Restaurant E-Menu', s:'An interactive menu for pizza and Sham pastries: categories, search, language toggle and WhatsApp ordering.', d:'A complete e-menu for Qanif restaurant (pizza and Sham pastries): categories including All, Sham pastries, Pizza, Juices and Orders.\nEvery item has a photo and price, with instant search and a language toggle, working smoothly on phone or computer — it is the sample I showcase for my e-menu service on Nafidhli.'}, tags:['HTML','CSS','JavaScript']},
+ {cat:'sites', grad:'linear-gradient(140deg,#0a1430,#1f6feb)', mark:'NOVASEC', img:'assets/image-2.jpg', live:'https://wa.me/249903670585', liveLabel:'workLink', ar:{t:'موقع شركة نوفا سيك NOVASEC', s:'موقع تعريفي لشركة أنظمة مراقبة وأمن: كاميرات وإنذار وتحكم بالدخول، وتواصل سريع عبر واتساب.', d:'موقع تعريفي لشركة نوفا سيك NOVASEC المتخصصة في أنظمة المراقبة والأمن: يعرض خدمات كاميرات المراقبة وأنظمة الإنذار والتحكم بالدخول في أقسام واضحة، مع إبراز مزايا الشركة وطريقة طلب الخدمة.\nالموقع سريع ومتجاوب مع كل الشاشات، وزر رابط العمل يفتح واتساب مباشرة لطلب الخدمة أو الاستفسار.'}, en:{t:'NOVASEC Security Systems Website', s:'A company website for a surveillance and security systems firm: cameras, alarms and access control, with quick WhatsApp contact.', d:'A company website for NOVASEC, a surveillance and security systems firm: it presents CCTV cameras, alarm systems and access control services in clear sections, highlighting the company strengths and how to request a service.\nThe site is fast and responsive on every screen, and the work link button opens WhatsApp directly to request a service or ask a question.'}, tags:['HTML','CSS','JavaScript']},
+ {cat:'stores', grad:'linear-gradient(140deg,#7b2ff7,#0066ff)', mark:'NovaTech', img:'assets/image-3.jpg', live:'https://wa.me/249903670585', liveLabel:'workLink', ar:{t:'متجر نوفا تك NovaTech الإلكتروني', s:'متجر إلكتروني بصفحة واحدة: سلة شراء ومفضلة وبحث وفلترة وطلب عبر واتساب.', d:'متجر إلكتروني بصفحة واحدة لمنتجات تقنية: يعرض المنتجات بصورها وأسعارها، مع سلة شراء كاملة ومفضلة وبحث فوري وفلترة حسب الفئة.\nالطلب يتم عبر واتساب مباشرة، والمتجر متجاوب مع الجوال والكمبيوتر — وهو نموذج العمل الذي أعرض به خدمة تصميم المتاجر الإلكترونية.'}, en:{t:'NovaTech Online Store', s:'A single-page online store: full cart, favourites, search, filtering and WhatsApp ordering.', d:'A single-page online store for tech products: products are shown with photos and prices, with a full shopping cart, favourites, instant search and category filtering.\nOrders go straight through WhatsApp, and the store is responsive on phones and computers — it is the sample I showcase for my online store design service.'}, tags:['HTML','CSS','JavaScript']}
 ];
 
 var FILTERS = [
  {k:'all', ar:'الكل', en:'All'},
- {k:'apps', ar:'تطبيقات ومنصات', en:'Apps & Platforms'},
- {k:'stores', ar:'متاجر', en:'Stores'},
- {k:'menus', ar:'منيوهات', en:'Menus'}
+ {k:'menus', ar:'منيوهات', en:'Menus'},
+ {k:'sites', ar:'مواقع', en:'Websites'},
+ {k:'stores', ar:'متاجر', en:'Stores'}
 ];
 
-var POSTS = [
- {grad:'linear-gradient(140deg,#123bd8,#081f7e)', icon:'code', cat:{ar:'تعلم البرمجة', en:'Learning to Code'}, mins:4, ar:{t:'أخطاء شائعة تخلي تعلمك للجافاسكريبت بطيء', s:'أكبر غلطة؟ تقفز بين الكورسات. دي الأخطاء البتضيع شهور من المبتدئين وكيف تتفاداها.', d:'الخطأ الأول: التنقل بين الكورسات. كل ما تبدأ كورس جديد تحس إنك بتبدأ من الصفر، والحل إنك تلتزم بمصدر واحد لحد ما تنهيه.\nالخطأ الثاني: المشاهدة بدون تطبيق. كل درس تشوفه لازم تكتب كوده بنفسك وتغيّر فيه، لأن الفهم الحقيقي بيجي من الكتابة لا المشاهدة.\nالخطأ الثالث: تأجيل المشاريع لحد ما «تجهز». أنت ما ح تجهز أبداً بالمشاهدة؛ المشاريع الصغيرة من أول شهر هي البتبني مستواك فعلياً.'}, en:{t:'Common Mistakes That Slow Your JavaScript Learning', s:'The biggest mistake? Jumping between courses. These are the traps that waste beginners\u2019 months — and how to avoid them.', d:'Mistake one: jumping between courses. Every new course makes you feel like you start from zero; the fix is committing to one source until you finish it.\nMistake two: watching without practising. Every lesson must be typed by your own hands and modified, because real understanding comes from writing, not watching.\nMistake three: postponing projects until you feel \u201cready\u201d. You never get ready by watching; small projects from the first month are what actually build your level.'}},
- {grad:'linear-gradient(140deg,#0e7a5f,#084c3b)', icon:'layers', cat:{ar:'مسارات التعلم', en:'Learning Paths'}, mins:5, ar:{t:'الفرونت إند والباك إند: الفرق ببساطة', s:'شنو البشوفه المستخدم وشنو البحصل وراء الكواليس؟ شرح بسيط بمثال من الحياة اليومية.', d:'الفرونت إند هو كل ما يراه المستخدم ويلمسه: الأزرار، الألوان، القوائم — مثل واجهة المحل وترتيب البضاعة.\nالباك إند هو ما يحدث خلف الكواليس: حفظ البيانات، تسجيل الدخول، ومعالجة الطلبات — مثل المخزن والمطبخ داخل نفس المحل.\nالخبر الجيد: لغة JavaScript تعمل في الاثنين، فتعلمها اليوم يفتح لك البابين معاً لاحقاً.'}, en:{t:'Front-End vs Back-End, Simply Explained', s:'What does the user see, and what happens behind the scenes? A simple explanation with an everyday example.', d:'The front-end is everything the user sees and touches: buttons, colours, menus — like a shop\u2019s storefront and shelves.\nThe back-end is what happens behind the scenes: saving data, logins, and processing orders — like the storage room and kitchen inside the same shop.\nThe good news: JavaScript works in both, so learning it today opens both doors later.'}},
- {grad:'linear-gradient(140deg,#b98a1d,#7a5410)', icon:'rocket', cat:{ar:'مشاريع عملية', en:'Practical Projects'}, mins:4, ar:{t:'كيف تبني أول مشروع برمجي صغير وتنهيه فعلاً', s:'سر إنهاء المشاريع ما حجمها، بل صغر الخطوة الأولى. خطة عملية من تجربتي مع مشاريعي.', d:'ابدأ بمشروع يخدم حاجة حقيقية حولك: منيو لمطعم قريب، أو صفحة لمنتج تبيعه — الحاجة الحقيقية تعطيك دافعاً للإنهاء.\nقسّم المشروع لمهام صغيرة جداً: صفحة واحدة، ثم قسم واحد، ثم زر واحد يعمل. كل مهمة منتهية وقود للمهمة البعدها.\nوأخيراً: انشر ما بنيته حتى لو ناقصاً. ردود فعل الناس الحقيقية تعلّمك أكثر من أي كورس، وتدفعك للتحسين.'}, en:{t:'How to Build Your First Small Project — and Actually Finish It', s:'The secret to finishing projects is not their size, but how small the first step is. A practical plan from my own projects.', d:'Start with a project that serves a real need around you: a menu for a nearby restaurant, or a page for a product you sell — a real need gives you the drive to finish.\nBreak the project into tiny tasks: one page, then one section, then one working button. Every finished task fuels the next.\nFinally, publish what you built even if incomplete. Real people\u2019s feedback teaches you more than any course and pushes you to improve.'}}
-];
 
 var STRIP = [
- {n:5, suffix:'+', ar:'مشاريع منجزة', en:'Completed projects'},
- {n:9, suffix:'', ar:'خدمات متاحة', en:'Services available'},
- {n:6, suffix:'', ar:'تقنيات أعمل بها', en:'Technologies'},
- {n:3, suffix:'', ar:'مقالات منشورة', en:'Published articles'}
+ {n:1, suffix:'+', ar:'مشاريع منجزة', en:'Completed projects'},
+ {n:8, suffix:'', ar:'خدمات متاحة', en:'Services available'},
+ {n:3, suffix:'', ar:'تقنيات أعمل بها', en:'Technologies'}
 ];
 
 /* ============ I18N ============ */
 var I18N = {
- ar:{brand:'عبدالعزيز الإمام',brandSub:'مطور واجهات أمامية',navHome:'الرئيسية',navAbout:'عني',navServices:'خدماتي',navWorks:'أعمالي',navBlog:'المدونة',navContact:'تواصل معي',langLabel:'اللغة',sideCta:'تواصل معي الآن',welcome:'مرحباً بك في موقعي الشخصي',heroName:'عبدالعزيز الإمام',rolePrefix:'أنا',heroLead:'أبني مواقع سريعة ومتجاوبة بـ HTML و CSS و JavaScript، وأصمم منيوهات إلكترونية تفاعلية للمطاعم والكافيهات تساعد أصحابها يستقبلوا طلبات أكثر بسهولة.',heroCta1:'تواصل معي',heroCta2:'أعمالي',hs1:'مشاريع منجزة',hs2:'خدمات أقدمها',hs3:'تقنيات أعمل بها',photoRole:'مطور واجهات أمامية',photoBadge:'مشاريع منجزة',aboutBadge:'عني',aboutTitle:'من أنا؟',aboutSub:'مطور واجهات أمامية من السودان، أتعلم وأبني كل يوم',aboutH:'رحلتي مع البرمجة',aboutP1:'أنا عبدالعزيز الإمام، مطور واجهات أمامية أعمل بـ HTML و CSS و JavaScript. أنجزت أساسيات HTML و CSS، وأواصل الآن خطة عملية مركزة في JavaScript مع مشاريع تطبيقية، لأن هدفي أن أبني منتجات حقيقية يستخدمها الناس، لا مجرد صفحات تجريبية.',aboutP2:'بنيت مشاريع حقيقية مثل منصة «نبض» لحجز الأطباء، ومتجر «لوميا» لمنتجات النساء، وعطور «وهج»، ومنيو إلكتروني لمطعم قنيف، وتطبيق «Life Core» لتنظيم الحياة. وأشارك رحلتي في التعلم مع المبتدئين بالعربية السودانية البسيطة.',svcBadge:'خدماتي',svcTitle:'ماذا أقدم لك؟',svcSub:'خدمات تطوير واجهات ومنيوهات إلكترونية بكود نظيف ومنظم وسهل التعديل',helpTxt:'دعني أساعدك في اختيار الخدمة المناسبة',helpCta:'تواصل عبر الواتساب',workBadge:'أعمالي',workTitle:'معرض أعمالي',workSub:'مشاريع حقيقية بنيتها من الصفر، اضغط على أي مشروع لعرض تفاصيله',blogBadge:'المدونة',blogTitle:'رؤى ونصائح للمبتدئين',blogSub:'محتوى عملي عن تعلم البرمجة وأدوات الذكاء الاصطناعي، بلغة بسيطة',newsTitle:'اشترك في النشرة البريدية',newsSub:'نصيحة برمجية عملية كل أسبوع، بدون إزعاج',newsPh:'بريدك الإلكتروني',newsBtn:'اشترك',newsOk:'تم تجهيز اشتراكك — أكّده من بريدك الإلكتروني.',contactBadge:'تواصل معي',contactTitle:'عندك مشروع؟ خلينا نتكلم',contactSub:'اطلب خدمة المناسبة لك أو اسأل عن أي خدمة، وأرد عليك بأسرع ما يمكن',cWays:'قنوات التواصل',cWaysP:'تواصل معي مباشرة عبر واتساب أو فيسبوك، أو انضم لمجتمع الواتساب التعليمي، أو راسلني بخصوص خدمة محددة من نموذج الطلب.',cWaDirect:'واتساب',cFb:'فيسبوك: عبدالعزيز الإمام',cFbShort:'فيسبوك',cWhats:'مجتمع الواتساب: تعلم البرمجة والذكاء الاصطناعي مع عزوز',cSvc:'تصفح خدماتي التسع واختر ما يناسبك',cWork:'شاهد أعمالي السابقة قبل أن تطلب',formTitle:'نموذج طلب خدمة',formSub:'املأ النموذج وستتجهز لك رسالة جاهزة تنسخها وترسلها لي.',fName:'الاسم',fService:'الخدمة المطلوبة',fMsg:'تفاصيل المشروع',fBtn:'تجهيز الرسالة',copyBtn:'نسخ الرسالة',footP:'مطور واجهات أمامية من السودان. أبني مواقع ومنيوهات إلكترونية سريعة ومتجاوبة، وأشارك رحلة تعلم البرمجة مع المبتدئين.',footLinks:'روابط سريعة',footSvc:'أبرز الخدمات',footS1:'تطوير واجهات الويب',footS2:'منيو إلكتروني تفاعلي',footS3:'صفحات هبوط',footS4:'مواقع شخصية',rights:'جميع الحقوق محفوظة',mClose:'إغلاق',mOrder:'اطلب هذه الخدمة الآن',setTitle:'الإعدادات',setTheme:'المظهر',setLight:'فاتح',setDark:'داكن',setColor:'اللون الرئيسي',setFont:'الخط',readMore:'اقرأ التفاصيل',orderSvc:'اطلب الخدمة',viewProject:'عرض المشروع',readArticle:'اقرأ المقال',svcDetails:'تفاصيل الخدمة',projectDetails:'تفاصيل المشروع',articleLabel:'مقال من المدونة',mins:'دقائق قراءة',copied:'تم النسخ!',msgIntro:'طلب خدمة جديد',roles:['مطور واجهات أمامية','مصمم منيوهات إلكترونية','يبني مشاريع ويب حقيقية','يشارك رحلة تعلم البرمجة']},
- en:{brand:'Abdalzyz Alemam',brandSub:'Front-End Developer',navHome:'Home',navAbout:'About',navServices:'Services',navWorks:'My Work',navBlog:'Blog',navContact:'Contact',langLabel:'Language',sideCta:'Contact Me Now',welcome:'Welcome to my personal website',heroName:'Abdalzyz Alemam',rolePrefix:'I am a',heroLead:'I build fast, responsive websites with HTML, CSS and JavaScript, and design interactive e-menus for restaurants and cafés that help owners receive more orders with ease.',heroCta1:'Contact Me',heroCta2:'My Work',hs1:'Completed projects',hs2:'Services offered',hs3:'Technologies I use',photoRole:'Front-End Developer',photoBadge:'Completed projects',aboutBadge:'About Me',aboutTitle:'Who Am I?',aboutSub:'A front-end developer from Sudan, learning and building every day',aboutH:'My Programming Journey',aboutP1:'I am Abdalzyz Alemam, a front-end developer working with HTML, CSS and JavaScript. I completed the HTML/CSS foundations and I am now following a focused, practical JavaScript plan with real projects, because my goal is to build real products people use — not just practice pages.',aboutP2:'I built real projects such as NABD, the doctor-booking platform; LUMÉA, the women\u2019s products store; Wahaj perfumes; an e-menu for Qanif restaurant; and Life Core, the life-organising app. I share my learning journey with beginners in simple Sudanese Arabic.',svcBadge:'My Services',svcTitle:'What Can I Do For You?',svcSub:'Front-end development and e-menu services with clean, organised, easy-to-edit code',helpTxt:'Let me help you choose the right service',helpCta:'Chat on WhatsApp',workBadge:'My Work',workTitle:'Work Gallery',workSub:'Real projects I built from scratch — tap any project to see its details',blogBadge:'Blog',blogTitle:'Insights & Tips for Beginners',blogSub:'Practical content about learning programming and AI tools, in simple language',newsTitle:'Subscribe to the Newsletter',newsSub:'One practical programming tip every week, no spam',newsPh:'Your email address',newsBtn:'Subscribe',newsOk:'Your subscription is ready — confirm it from your inbox.',contactBadge:'Contact',contactTitle:'Have a Project? Let\u2019s Talk',contactSub:'Order the service that fits you or ask about any service, and I will reply as soon as I can',cWays:'Contact Channels',cWaysP:'Reach me directly on WhatsApp or Facebook, join my educational WhatsApp community, or send a specific service request through the order form.',cWaDirect:'WhatsApp',cFb:'Facebook: Abdalzyz Alemam',cFbShort:'Facebook',cWhats:'WhatsApp community: Learn Programming & AI with Azouz',cSvc:'Browse my nine services and pick what fits you',cWork:'See my previous work before you order',formTitle:'Service Order Form',formSub:'Fill in the form and a ready message will be prepared for you to copy and send.',fName:'Name',fService:'Requested service',fMsg:'Project details',fBtn:'Prepare the Message',copyBtn:'Copy the Message',footP:'A front-end developer from Sudan. I build fast, responsive websites and e-menus, and share the programming learning journey with beginners.',footLinks:'Quick Links',footSvc:'Top Services',footS1:'Front-End Development',footS2:'Interactive E-Menu',footS3:'Landing Pages',footS4:'Personal Websites',rights:'All rights reserved',mClose:'Close',mOrder:'Order This Service Now',setTitle:'Settings',setTheme:'Theme',setLight:'Light',setDark:'Dark',setColor:'Primary Color',setFont:'Font',readMore:'Read details',orderSvc:'Order service',viewProject:'View project',readArticle:'Read article',svcDetails:'Service details',projectDetails:'Project details',articleLabel:'Blog article',mins:'min read',copied:'Copied!',msgIntro:'New service request',roles:['Front-End Developer','Interactive E-Menu Designer','Builder of Real Web Projects','Sharing the Coding Journey']}
+ ar:{brand:'عبدالعزيز الإمام',brandSub:'مطور واجهات أمامية',navHome:'الرئيسية',navAbout:'عني',navServices:'خدماتي',navWorks:'أعمالي',navContact:'تواصل معي',langLabel:'اللغة',sideCta:'تواصل معي الآن',welcome:'مرحباً بك في موقعي الشخصي',heroName:'عبدالعزيز الإمام',rolePrefix:'أنا',heroLead:'أبني مواقع سريعة ومتجاوبة بـ HTML و CSS و JavaScript، وأصمم منيوهات إلكترونية تفاعلية للمطاعم والكافيهات تساعد أصحابها يستقبلوا طلبات أكثر بسهولة.',heroCta1:'تواصل معي',heroCta2:'أعمالي',hs1:'مشاريع منجزة',hs2:'خدمات أقدمها',hs3:'تقنيات أعمل بها',photoRole:'مطور واجهات أمامية',photoBadge:'مشاريع منجزة',aboutBadge:'عني',aboutTitle:'من أنا؟',aboutSub:'مطور واجهات أمامية من السودان، أحوّل الأفكار والتصاميم إلى مواقع سريعة ومتجاوبة مع كل الشاشات',aboutH1:'خبرتي في تطوير الويب',aboutP1:'أنا عبدالعزيز الإمام، مطور واجهات أمامية بخبرة عملية في لغات الويب الأساسية: HTML و CSS و JavaScript. أبني بها مواقع سريعة ومتجاوبة مع كل الشاشات وتجارب تفاعلية سلسة، لأن هدفي أن أبني منتجات حقيقية يستخدمها الناس، لا مجرد صفحات تجريبية.',svcBadge:'خدماتي',svcTitle:'ماذا أقدم لك؟',svcSub:'خدمات تطوير واجهات ومنيوهات إلكترونية بكود نظيف ومنظم وسهل التعديل',helpTxt:'دعني أساعدك في اختيار الخدمة المناسبة',helpCta:'تواصل عبر الواتساب',workBadge:'أعمالي',workTitle:'معرض أعمالي',workSub:'مشاريع حقيقية بنيتها من الصفر، اضغط على أي مشروع لعرض تفاصيله',contactBadge:'تواصل معي',contactTitle:'عندك مشروع؟ خلينا نتكلم',contactSub:'اطلب خدمة المناسبة لك أو اسأل عن أي خدمة، وأرد عليك بأسرع ما يمكن',cWays:'قنوات التواصل',cWaysP:'انضم لمجتمع الواتساب التعليمي، أو راسلني بخصوص خدمة محددة من نموذج الطلب، وتجد أيقونات واتساب وفيسبوك في أسفل الصفحة للتواصل المباشر.',cWaDirect:'واتساب',cWaBtn:'راسلني على واتساب',cFb:'فيسبوك: عبدالعزيز الإمام',cFbShort:'فيسبوك',cWhats:'مجتمع الواتساب: تعلم البرمجة والذكاء الاصطناعي مع عزوز',cSvc:'تصفح خدماتي الثماني واختر ما يناسبك',cWork:'شاهد أعمالي السابقة قبل أن تطلب',formTitle:'نموذج طلب خدمة',formSub:'املأ النموذج واضغط إرسال الرسالة ليفتح واتساب ويرسل طلبك مباشرة.',fName:'الاسم',fService:'الخدمة المطلوبة',fMsg:'تفاصيل المشروع',fBtn:'إرسال الرسالة',footP:'مطور واجهات أمامية من السودان. أبني مواقع ومنيوهات إلكترونية سريعة ومتجاوبة، وأشارك رحلة تعلم البرمجة مع المبتدئين.',footLinks:'روابط سريعة',footSvc:'أبرز الخدمات',footS1:'تطوير واجهات الويب',footS2:'منيو إلكتروني تفاعلي',footS3:'صفحات هبوط',footS4:'مواقع شخصية',rights:'جميع الحقوق محفوظة',mClose:'إغلاق',mOrder:'اطلب هذه الخدمة الآن',setTitle:'الإعدادات',setTheme:'المظهر',setLight:'فاتح',setDark:'داكن',setColor:'اللون الرئيسي',setFont:'الخط',readMore:'اقرأ التفاصيل',orderSvc:'اطلب الخدمة',viewProject:'عرض المشروع',livePreview:'معاينة حية',workLink:'رابط العمل',svcDetails:'تفاصيل الخدمة',projectDetails:'تفاصيل المشروع',copied:'تم النسخ!',msgIntro:'طلب خدمة جديد',roles:['مطور واجهات أمامية','مصمم منيوهات إلكترونية']},
+ en:{brand:'Abdalzyz Alemam',brandSub:'Front-End Developer',navHome:'Home',navAbout:'About',navServices:'Services',navWorks:'My Work',navContact:'Contact',langLabel:'Language',sideCta:'Contact Me Now',welcome:'Welcome to my personal website',heroName:'Abdalzyz Alemam',rolePrefix:'I am a',heroLead:'I build fast, responsive websites with HTML, CSS and JavaScript, and design interactive e-menus for restaurants and cafés that help owners receive more orders with ease.',heroCta1:'Contact Me',heroCta2:'My Work',hs1:'Completed projects',hs2:'Services offered',hs3:'Technologies I use',photoRole:'Front-End Developer',photoBadge:'Completed projects',aboutBadge:'About Me',aboutTitle:'Who Am I?',aboutSub:'A front-end developer from Sudan — I turn ideas and designs into fast, responsive websites for every screen',aboutH1:'My Experience in Web Development',aboutP1:'I am Abdalzyz Alemam, a front-end developer with hands-on experience in the core web languages: HTML, CSS and JavaScript. I use them to build fast websites that respond to every screen and smooth interactive experiences, because my goal is to build real products people actually use, not just practice pages.',svcBadge:'My Services',svcTitle:'What Can I Do For You?',svcSub:'Front-end development and e-menu services with clean, organised, easy-to-edit code',helpTxt:'Let me help you choose the right service',helpCta:'Chat on WhatsApp',workBadge:'My Work',workTitle:'Work Gallery',workSub:'Real projects I built from scratch — tap any project to see its details',contactBadge:'Contact',contactTitle:'Have a Project? Let\u2019s Talk',contactSub:'Order the service that fits you or ask about any service, and I will reply as soon as I can',cWays:'Contact Channels',cWaysP:'Join my educational WhatsApp community, or send a specific service request through the order form — you will also find WhatsApp and Facebook icons at the bottom of the page for direct contact.',cWaDirect:'WhatsApp',cWaBtn:'Message me on WhatsApp',cFb:'Facebook: Abdalzyz Alemam',cFbShort:'Facebook',cWhats:'WhatsApp community: Learn Programming & AI with Azouz',cSvc:'Browse my eight services and pick what fits you',cWork:'See my previous work before you order',formTitle:'Service Order Form',formSub:'Fill in the form and press Send the Message to open WhatsApp and send your request directly.',fName:'Name',fService:'Requested service',fMsg:'Project details',fBtn:'Send the Message',footP:'A front-end developer from Sudan. I build fast, responsive websites and e-menus, and share the programming learning journey with beginners.',footLinks:'Quick Links',footSvc:'Top Services',footS1:'Front-End Development',footS2:'Interactive E-Menu',footS3:'Landing Pages',footS4:'Personal Websites',rights:'All rights reserved',mClose:'Close',mOrder:'Order This Service Now',setTitle:'Settings',setTheme:'Theme',setLight:'Light',setDark:'Dark',setColor:'Primary Color',setFont:'Font',readMore:'Read details',orderSvc:'Order service',viewProject:'View project',livePreview:'Live Preview',workLink:'Work Link',svcDetails:'Service details',projectDetails:'Project details',copied:'Copied!',msgIntro:'New service request',roles:['Front-End Developer','Interactive E-Menu Designer']}
 };
-var lang = 'ar';
+/* Default language is Arabic for new visitors; a previously saved choice
+   (st.lang in abdalzyzSettings, applied to <html lang> by the head boot
+   script) is respected. */
+var lang = (document.documentElement.getAttribute('lang') === 'en') ? 'en' : 'ar';
 var T = function(k){ return I18N[lang][k]; };
 
 /* ============ RENDER ============ */
+function projectCount(){
+  return (typeof WORKS !== 'undefined' && WORKS && WORKS.length) ? WORKS.length : document.querySelectorAll('#workGrid .work').length;
+}
 function renderDynamic(){
-  document.getElementById('valuesRow').innerHTML = VALUES.map(function(v){
-    return '<div class="value">'+IC[v.icon]+v[lang]+'</div>';
+  var pc = projectCount();
+  document.querySelectorAll('[data-project-count]').forEach(function(el){ el.setAttribute('data-count', pc); });
+  document.getElementById('valuesRow').innerHTML = VALUES.map(function(v,i){
+    return '<div class="value reveal" style="--i:'+(i%5)+'">'+IC[v.icon]+v[lang]+'</div>';
   }).join('');
-  document.getElementById('aboutStats').innerHTML = ABOUT_STATS.map(function(s){
-    return '<div class="stat-row"><div class="ic">'+IC[s.icon]+'</div><div><div class="num"><span class="count" data-count="'+s.n+'">0</span>'+s.suffix+'</div><div class="lbl">'+s[lang]+'</div></div></div>';
+  document.getElementById('aboutStats').innerHTML = ABOUT_STATS.map(function(s,i){
+    var val = (i===0 ? pc : s.n);
+    return '<div class="stat-row reveal rv-left" style="--i:'+i+'"><div class="ic">'+IC[s.icon]+'</div><div><div class="num"><span class="count" data-count="'+val+'">0</span>'+s.suffix+'</div><div class="lbl">'+s[lang]+'</div></div></div>';
   }).join('');
   document.getElementById('svcGrid').innerHTML = SERVICES.map(function(s,i){
-    return '<article class="svc reveal in"><span class="no">'+String(i+1).padStart(2,'0')+'</span><div class="ic">'+IC[s.icon]+'</div><h3>'+s[lang].t+'</h3><p>'+s[lang].s+'</p><div class="row"><button class="link-btn" data-svc="'+i+'">'+T('readMore')+'</button><button class="mini-btn" data-svc-order="'+i+'">'+T('orderSvc')+'</button></div></article>';
+    return '<article class="svc reveal fade-up tilt" style="--i:'+i+'"><span class="no">'+String(i+1).padStart(2,'0')+'</span><div class="ic">'+IC[s.icon]+'</div><h3>'+s[lang].t+'</h3><p>'+s[lang].s+'</p><div class="row"><button class="link-btn" data-svc="'+i+'">'+T('readMore')+'</button><button class="mini-btn" data-svc-order="'+i+'">'+T('orderSvc')+'</button></div></article>';
   }).join('');
   document.getElementById('workFilters').innerHTML = FILTERS.map(function(f,i){
     return '<button data-filter="'+f.k+'" class="'+(i===0?'on':'')+'">'+f[lang]+'</button>';
   }).join('');
   document.getElementById('workGrid').innerHTML = WORKS.map(function(w,i){
-    return '<article class="work" data-cat="'+w.cat+'"><div class="thumb" style="background:'+w.grad+'"><span class="tag">'+FILTERS.filter(function(f){return f.k===w.cat})[0][lang]+'</span><span class="t">'+w.mark+'</span></div><div class="body"><h3>'+w[lang].t+'</h3><p>'+w[lang].s+'</p><div class="tags">'+w.tags.map(function(t){return '<span>'+t+'</span>'}).join('')+'</div><button class="btn btn-blue" data-work="'+i+'">'+T('viewProject')+'</button></div></article>';
+    var thumb = w.img
+      ? '<img class="timg" src="'+w.img+'" alt="'+w[lang].t+'" loading="lazy">'
+      : '<span class="t">'+w.mark+'</span>';
+    var liveBtn = w.live
+      ? '<a class="btn btn-live" href="'+w.live+'" target="_blank" rel="noopener">'+(w.liveLabel?T(w.liveLabel):T('livePreview'))+'</a>'
+      : '';
+    return '<article class="work reveal rv-zoom tilt" style="--i:'+(i%3)+'" data-cat="'+w.cat+'"><div class="thumb'+(w.portrait?' thumb-portrait':'')+'" style="background:'+(w.portrait?'#f6f1e6':w.grad)+'"><span class="tag">'+FILTERS.filter(function(f){return f.k===w.cat})[0][lang]+'</span>'+thumb+'</div><div class="body"><h3>'+w[lang].t+'</h3><p>'+w[lang].s+'</p><div class="tags">'+w.tags.map(function(t){return '<span>'+t+'</span>'}).join('')+'</div><div class="work-actions"><button class="btn btn-blue" data-work="'+i+'">'+T('viewProject')+'</button>'+liveBtn+'</div></div></article>';
   }).join('');
-  document.getElementById('stripStats').innerHTML = STRIP.map(function(s){
-    return '<div><div class="num"><span class="count" data-count="'+s.n+'">0</span>'+s.suffix+'</div><div class="lbl">'+s[lang]+'</div></div>';
-  }).join('');
-  document.getElementById('blogGrid').innerHTML = POSTS.map(function(p,i){
-    return '<article class="post reveal in"><div class="thumb" style="background:'+p.grad+'">'+IC[p.icon]+'</div><div class="body"><span class="cat">'+p.cat[lang]+'</span><h3>'+p[lang].t+'</h3><p>'+p[lang].s+'</p><div class="meta">'+p.mins+' '+T('mins')+'</div><button class="link-btn" data-post="'+i+'" style="align-self:flex-start;padding-inline:0">'+T('readArticle')+'</button></div></article>';
+  (function(){
+    var rendered = document.querySelectorAll('#workGrid .work').length;
+    if(rendered) pc = rendered;
+    document.querySelectorAll('[data-project-count]').forEach(function(el){ el.setAttribute('data-count', pc); });
+  })();
+  document.getElementById('stripStats').innerHTML = STRIP.map(function(s,i){
+    var val = (i===0 ? pc : s.n);
+    return '<div><div class="num"><span class="count" data-count="'+val+'">0</span>'+s.suffix+'</div><div class="lbl">'+s[lang]+'</div></div>';
   }).join('');
   document.getElementById('fService').innerHTML = SERVICES.map(function(s){
     return '<option>'+s[lang].t+'</option>';
   }).join('');
   bindDynamic();
   observeCounts();
+  scheduleSvcFallback();
 }
 
 function applyLang(){
@@ -141,6 +151,8 @@ function setLang(l){
   document.documentElement.lang = l;
   document.documentElement.dir = (l==='ar') ? 'rtl' : 'ltr';
   document.title = (l==='ar') ? 'عبدالعزيز الإمام — مطور واجهات أمامية' : 'Abdalzyz Alemam — Front-End Developer';
+  /* Remember the visitor's language choice alongside the other settings */
+  if(typeof siteSettings !== 'undefined'){ siteSettings.lang = l; saveSettings(); }
   applyLang();
 }
 
@@ -148,11 +160,16 @@ function setLang(l){
 var counted = new WeakSet();
 function animateCount(el){
   var target = parseInt(el.getAttribute('data-count'),10);
-  var dur = 1400, start = null;
+  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    el.textContent = target;
+    return;
+  }
+  /* Slow, clearly noticeable count-up: ~2.5s with a smooth ease-out curve */
+  var dur = 2500, start = null;
   function step(ts){
     if(!start) start = ts;
     var p = Math.min((ts-start)/dur, 1);
-    el.textContent = Math.round(target * (1-Math.pow(1-p,3)));
+    el.textContent = Math.round(target * (1-Math.pow(1-p,4)));
     if(p<1) requestAnimationFrame(step);
     else { el.classList.add('done'); setTimeout(function(){el.classList.remove('done')},550); }
   }
@@ -168,25 +185,55 @@ function inView(el, margin){
 }
 function checkInView(){
   document.querySelectorAll('.count').forEach(function(el){
-    if(!counted.has(el) && inView(el, 300)){ counted.add(el); animateCount(el); }
+    if(!counted.has(el) && inView(el, 10)){ counted.add(el); animateCount(el); }
   });
   document.querySelectorAll('.reveal:not(.in)').forEach(function(el){
-    if(inView(el, 200)) el.classList.add('in');
+    if(inView(el, 200)){
+      el.classList.add('in');
+      /* Service cards cascade with a graduated stagger (delay up to ~0.9s plus
+         the 0.7s rise), so clear their delay only after the cascade finished;
+         clearing it earlier would cut the last cards' rise short. */
+      var clearAfter = el.classList.contains('fade-up') ? 2100 : 950;
+      setTimeout(function(){ el.style.transitionDelay='0ms'; }, clearAfter);
+    }
   });
 }
 window.addEventListener('scroll', checkInView, {passive:true});
 window.addEventListener('resize', checkInView);
+/* Safety net for the service cards: they must never stay hidden. The scroll
+   check above is the primary trigger (staggered Fade Up on scroll into view),
+   but if it has not fired shortly after the cards are rendered — for any
+   reason, e.g. a full-page preview capture that never really scrolls —
+   reveal them all automatically, with the same per-card stagger (their CSS
+   transition-delay still applies). The delay must stay well inside the
+   preview capture window: the old 4000ms fired after the shot was taken,
+   which is why the cards stayed invisible in previews. Re-armed on every
+   render (e.g. after a language switch rebuilds the cards). */
+var svcFallbackTimer = null;
+function scheduleSvcFallback(){
+  if(svcFallbackTimer) clearTimeout(svcFallbackTimer);
+  svcFallbackTimer = setTimeout(function(){
+    document.querySelectorAll('.svc.fade-up:not(.in)').forEach(function(el){ el.classList.add('in'); });
+  }, 1400);
+}
 var checkTicks = 0;
 var checkInt = setInterval(function(){
   checkInView();
   if(++checkTicks > 10) clearInterval(checkInt);
 }, 700);
-/* Safety sweep: guarantee final values/visibility even if the reader
-   jumps straight to a section (e.g. via an anchor) without scrolling. */
+/* Counters start only when their number actually scrolls into view
+   (handled by checkInView above) — no forced early run, so the slow
+   count-up stays noticeable in the hero, About stats and stats strip.
+   The reveal sweep below only guarantees section visibility. */
 setTimeout(function(){
-  document.querySelectorAll('.count').forEach(function(el){
-    if(!counted.has(el)){ counted.add(el); animateCount(el); }
-  });
+  /* Final guarantee for every reveal element, service cards included: the
+     cards' real class is "svc reveal fade-up tilt", and this sweep used to
+     exclude them with :not(.fade-up) — leaving them dependent on the old
+     4000ms fallback that fired after preview captures were taken, so they
+     rendered in the DOM but stayed invisible in screenshots. The staggered
+     Fade Up still plays on scroll via checkInView long before this sweep
+     for anyone who scrolls to the section; the sweep (and the faster
+     scheduleSvcFallback net) only fires for cards still hidden. */
   document.querySelectorAll('.reveal:not(.in)').forEach(function(el){ el.classList.add('in'); });
 }, 2600);
 
@@ -209,14 +256,25 @@ function startType(){
   tick();
 }
 
+/* ============ WHATSAPP ORDER MESSAGE (per service, in the current page language) ============ */
+function serviceOrderUrl(s){
+  var name = s[lang].t;
+  var msg = (lang === 'ar')
+    ? 'السلام عليكم، عايز أطلب خدمة ' + name + '، ممكن تفاصيل الخدمة والسعر والمدة؟'
+    : 'Hello, I would like to order the "' + name + '" service. Could you share the details, price, and duration?';
+  return 'https://wa.me/249903670585?text=' + encodeURIComponent(msg);
+}
+
 /* ============ MODAL ============ */
 var modalWrap = document.getElementById('modalWrap');
-function openModal(icon, label, title, body, showOrder){
+function openModal(icon, label, title, body, showOrder, orderUrl){
   document.getElementById('mIcon').innerHTML = IC[icon] || IC.code;
   document.getElementById('mLabel').textContent = label;
   document.getElementById('mTitle').textContent = title;
   document.getElementById('mBody').textContent = body;
-  document.getElementById('mOrderBtn').style.display = showOrder ? '' : 'none';
+  var orderBtn = document.getElementById('mOrderBtn');
+  orderBtn.style.display = showOrder ? '' : 'none';
+  orderBtn.href = orderUrl || 'https://wa.me/249903670585';
   modalWrap.classList.add('open');
   document.body.style.overflow = 'hidden';
 }
@@ -230,27 +288,19 @@ function bindDynamic(){
   document.querySelectorAll('[data-svc]').forEach(function(b){
     b.addEventListener('click', function(){
       var s = SERVICES[+b.getAttribute('data-svc')];
-      openModal(s.icon, T('svcDetails'), s[lang].t, s[lang].d, true);
+      openModal(s.icon, T('svcDetails'), s[lang].t, s[lang].d, true, serviceOrderUrl(s));
     });
   });
   document.querySelectorAll('[data-svc-order]').forEach(function(b){
     b.addEventListener('click', function(){
       var s = SERVICES[+b.getAttribute('data-svc-order')];
-      document.getElementById('fService').value = s[lang].t;
-      closeSidebar();
-      document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+      window.open(serviceOrderUrl(s), '_blank', 'noopener');
     });
   });
   document.querySelectorAll('[data-work]').forEach(function(b){
     b.addEventListener('click', function(){
       var w = WORKS[+b.getAttribute('data-work')];
       openModal('brief', T('projectDetails'), w[lang].t, w[lang].d, true);
-    });
-  });
-  document.querySelectorAll('[data-post]').forEach(function(b){
-    b.addEventListener('click', function(){
-      var p = POSTS[+b.getAttribute('data-post')];
-      openModal(p.icon, T('articleLabel'), p[lang].t, p[lang].d, false);
     });
   });
   document.querySelectorAll('#workFilters button').forEach(function(b){
@@ -290,36 +340,13 @@ document.getElementById('toTop').addEventListener('click', function(){ window.sc
 checkInView();
 
 /* ============ FORMS ============ */
-document.getElementById('newsForm').addEventListener('submit', function(e){
-  e.preventDefault();
-  var em = document.getElementById('newsEmail').value.trim();
-  if(!em) return;
-  var ma = document.createElement('a');
-  ma.href = 'mailto:?subject=' + encodeURIComponent(T('newsTitle')) + '&body=' + encodeURIComponent(em);
-  document.body.appendChild(ma); ma.click(); document.body.removeChild(ma);
-  document.getElementById('newsOk').style.display = 'block';
-});
-var lastMsg = '';
 document.getElementById('orderForm').addEventListener('submit', function(e){
   e.preventDefault();
   var name = document.getElementById('fName').value.trim();
   var svc = document.getElementById('fService').value;
   var msg = document.getElementById('fMsg').value.trim();
-  lastMsg = T('msgIntro') + '\n' + T('fName') + ': ' + name + '\n' + T('fService') + ': ' + svc + (msg ? '\n' + T('fMsg') + ': ' + msg : '');
-  var out = document.getElementById('msgOut');
-  out.textContent = lastMsg;
-  out.classList.add('show');
-  document.getElementById('copyBtn').style.display = '';
-});
-document.getElementById('copyBtn').addEventListener('click', function(){
-  var btn = this;
-  function done(){ var old = btn.textContent; btn.textContent = T('copied'); setTimeout(function(){ btn.textContent = old; },1600); }
-  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(lastMsg).then(done).catch(done); }
-  else {
-    var ta = document.createElement('textarea'); ta.value = lastMsg; document.body.appendChild(ta); ta.select();
-    try{ document.execCommand('copy'); }catch(e){}
-    document.body.removeChild(ta); done();
-  }
+  var text = T('msgIntro') + '\n' + T('fName') + ': ' + name + '\n' + T('fService') + ': ' + svc + (msg ? '\n' + T('fMsg') + ': ' + msg : '');
+  window.open('https://wa.me/249903670585?text=' + encodeURIComponent(text), '_blank', 'noopener');
 });
 
 /* ============ SETTINGS (gear panel) ============ */
@@ -329,13 +356,14 @@ var FONT_NAMES = {
   en:{cairo:'Cairo',tajawal:'Tajawal',readex:'Readex Pro',almarai:'Almarai'}
 };
 var COLOR_NAMES = {
-  ar:{blue:'أزرق',purple:'بنفسجي',green:'أخضر',orange:'برتقالي',pink:'وردي'},
-  en:{blue:'Blue',purple:'Purple',green:'Green',orange:'Orange',pink:'Pink'}
+  ar:{blue:'أزرق كهربائي',cyan:'سماوي نيون',gray:'رمادي داكن',gold:'ذهبي فاتح'},
+  en:{blue:'Electric Blue',cyan:'Neon Cyan',gray:'Dark Gray',gold:'Light Gold'}
 };
 var siteSettings = {
   theme: document.documentElement.getAttribute('data-theme') || 'light',
-  color: document.documentElement.getAttribute('data-color') || 'blue',
-  font: document.documentElement.getAttribute('data-font') || 'cairo'
+  color: document.documentElement.getAttribute('data-color') || 'cyan',
+  font: document.documentElement.getAttribute('data-font') || 'almarai',
+  lang: lang
 };
 function saveSettings(){ try{ localStorage.setItem(SETTINGS_KEY, JSON.stringify(siteSettings)); }catch(e){} }
 function applySettings(){
@@ -380,5 +408,51 @@ document.querySelectorAll('[data-color-opt]').forEach(function(b){
 document.getElementById('fontSelect').addEventListener('change', function(){ siteSettings.font = this.value; applySettings(); saveSettings(); });
 applySettings();
 
+/* ============ MODERN MOTION: dots, tilt, parallax ============ */
+var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function createHeroDots(){
+  if(reduceMotion) return;
+  var hero = document.querySelector('.hero');
+  if(!hero || hero.querySelector('.hero-dot')) return;
+  for(var i=0;i<16;i++){
+    var d = document.createElement('span');
+    d.className = 'hero-dot';
+    var size = 3 + Math.random()*6;
+    d.style.width = size+'px'; d.style.height = size+'px';
+    d.style.left = (Math.random()*92)+'%';
+    d.style.top = (35 + Math.random()*60)+'%';
+    d.style.animationDuration = (7 + Math.random()*8)+'s';
+    d.style.animationDelay = (Math.random()*7)+'s';
+    hero.appendChild(d);
+  }
+}
+function bindTilt(){
+  if(reduceMotion || !window.matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  document.querySelectorAll('.tilt').forEach(function(card){
+    if(card._tiltBound) return; card._tiltBound = true;
+    card.addEventListener('mousemove', function(e){
+      var r = card.getBoundingClientRect();
+      var x = (e.clientX - r.left)/r.width - .5;
+      var y = (e.clientY - r.top)/r.height - .5;
+      card.style.transform = 'translateY(-7px) perspective(800px) rotateX('+(-y*4).toFixed(2)+'deg) rotateY('+(x*4).toFixed(2)+'deg)';
+    });
+    card.addEventListener('mouseleave', function(){ card.style.transform=''; });
+  });
+  var ring = document.getElementById('photoRing');
+  var heroSec = document.querySelector('.hero');
+  if(ring && heroSec && !heroSec._parBound){
+    heroSec._parBound = true;
+    heroSec.addEventListener('mousemove', function(e){
+      var x = (e.clientX/window.innerWidth - .5)*10;
+      var y = (e.clientY/window.innerHeight - .5)*8;
+      ring.style.translate = x+'px '+y+'px';
+    });
+  }
+}
+var _origBind = bindDynamic;
+bindDynamic = function(){ _origBind(); bindTilt(); setTimeout(checkInView, 60); };
+
 /* ============ INIT ============ */
-applyLang();
+createHeroDots();
+setLang(lang);
+bindTilt();
